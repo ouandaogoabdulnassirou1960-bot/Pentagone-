@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "Pentagone — Atelier de couture",
+  "short_name": "Pentagone",
+  "description": "Gestion d'atelier, clients, mesures, commandes et modèles de couture.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#20251F",
+  "theme_color": "#30382B",
+  "icons": [
+    {
+      "src": "/icons/pentagone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
