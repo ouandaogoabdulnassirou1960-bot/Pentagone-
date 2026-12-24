@@ -1,4 +1,4 @@
-const CACHE_NAME = "pentagone-pwa-v3";
+const CACHE_NAME = "pentagone-pwa-v4";
 const APP_SHELL = ["/", "/index.html", "/manifest.json", "/icons/pentagone.svg", "/icons/pentagone-192.png", "/icons/pentagone-512.png"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_SHELL)));
