@@ -2,23 +2,24 @@
 
 Application web en français destinée aux couturiers, ateliers et marques.
 
-## Objectif
-Centraliser la gestion d'un atelier de couture : clients, fiches de mesures, commandes, modèles/patrons, devis et coûts, ainsi que les étapes de production.
+## Code transféré
+Le fichier `index.html` à la racine contient le code HTML, CSS et JavaScript complet de la version disponible du prototype. Il a été relu après envoi depuis GitHub et vérifié comme fichier HTML complet.
 
-## État du prototype
-Le prototype HTML actuel comprend :
-- un écran d'accueil et le choix du profil (couturier, atelier, marque) ;
-- un tableau de bord ;
-- la gestion locale des clients, mesures et commandes ;
-- un catalogue de modèles ;
-- un calcul simple de devis en FCFA ;
-- une vue des étapes de production ;
-- une interface responsive avec identité visuelle bleu nuit, crème et or et animations légères.
+## Fonctions présentes
+- Écran d'accueil et sélection du profil : couturier, atelier ou marque.
+- Tableau de bord.
+- Carnet de clients et coordonnées.
+- Fiches de mesures : poitrine, taille, hanches et longueur.
+- Création et suivi de commandes.
+- Catalogue de modèles et patrons.
+- Calcul simple de devis en FCFA.
+- Étapes de production de l'atelier.
+- Interface responsive, logo pentagone et animations d'interface.
 
-## Limites connues
-- Les données sont conservées dans le stockage local du navigateur (localStorage).
-- L'authentification et la synchronisation cloud ne sont pas encore activées.
-- Le patronage automatique professionnel, les ajustements de pièces, le gradage et l'export PDF à échelle réelle restent à développer.
+## Limites de cette version
+- Les données sont conservées localement dans le navigateur (`localStorage`).
+- L'authentification et la synchronisation cloud ne sont pas activées.
+- Le patronage automatique professionnel, les ajustements géométriques, le gradage et l'export PDF à échelle réelle restent à développer.
 
-## Fichiers source
-Les versions HTML du prototype doivent être ajoutées à la racine du dépôt après récupération de leur contenu source intégral. Les descriptions extraites ne doivent pas être utilisées comme substitut au code.
+## Dépôt
+Le code est enregistré sur la branche `main` de ce dépôt.
